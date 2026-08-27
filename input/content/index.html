@@ -172,6 +172,9 @@ l'exploitation de bornes d'arcades et de jeux vidéos sous ses différentes form
         <div class="game">
             <img src="home/games/{{ game.image }}" alt="{{ game.name }}">
             <h3>
+                {% if game.num and game.num > 1 %}
+                {{ game.num }}
+                {% endif %}
                 {{ game.name }}
                 {% if game.ver %}
                 <small>{{ game.ver }}</small>

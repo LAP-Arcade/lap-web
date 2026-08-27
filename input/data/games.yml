@@ -1,26 +1,38 @@
 - name: beatmania IIDX
-  ver: 31 EPOLIS
+  ver: 32 Pinky Crush
+  num: 1
   image: iidx_lap2.jpg
 
 - name: Dance Dance Revolution
   ver: A3
+  num: 1
   image: ddr_lap2.jpg
 
 - name: DANCERUSH STARDOM
+  num: 1
   image: drs_lap2.jpg
 
 - name: GROOVE COASTER
   ver: 4MAX DIAMOND GALAXY
+  num: 1
   image: gc_lap2.jpg
 
 - name: jubeat
-  ver: Ave.
+  ver: Beyond the Ave.
+  num: 2
   image: jubeat_lap2.jpg
 
 - name: SOUND VOLTEX
   ver: EXCEED GEAR
+  num: 1
   image: sdvx_lap2.jpg
 
 - name: WACCA
   ver: REVERSE
+  num: 2
   image: wacca_lap2.jpg
+
+- name: CHUNITHM
+  ver: X-VERSE-X
+  num: 1
+  image: chunithm_lap2.jpg
