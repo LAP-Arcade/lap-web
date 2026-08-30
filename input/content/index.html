@@ -57,13 +57,14 @@
         margin-top: 2em;
     }
 
-    #background {
+    body::before {
+        content: '';
         position: fixed;
         top: 0;
         left: 0;
         width: 100%;
         height: 100%;
-        object-fit: cover;
+        background: url('home/mynameis.jpg') center / cover no-repeat;
         z-index: -1;
         filter: blur(10px) brightness(0.2);
     }
@@ -148,7 +149,6 @@
 
 <body>
 
-<img id="background" src="home/mynameis.jpg">
 <img id="mottie" src="home/mottie_coucou.png" alt="Mottie Coucou">
 
 <div id="title">
@@ -161,8 +161,8 @@
 <div class="page">
     <h2>L'association</h2>
     <p>
-        L'association <i>Le Local Arcade Paris</i> (abrégé en LAP) a pour but la sauvegarde, l'entretient, l'utilisation, la promotion et
-l'exploitation de bornes d'arcades et de jeux vidéos sous ses différentes formes, en particulier les jeux de rythme japonais. Afin de les faire découvrir au plus grand nombre, l'association ouvre régulièrement son local au public (fermé en ce moment).
+        L'association <i>Le Local Arcade Paris</i> (abrégé en LAP) a pour but la sauvegarde, l'entretien, l'utilisation, la promotion et
+l'exploitation de bornes d'arcades et de jeux vidéo sous ses différentes formes, en particulier les jeux de rythme japonais. Afin de les faire découvrir au plus grand nombre, l'association ouvre son local au public.
     </p>
 
     <h2>Les jeux</h2>
@@ -170,8 +170,11 @@ l'exploitation de bornes d'arcades et de jeux vidéos sous ses différentes form
     <div id="games">
         {% for game in data.games %}
         <div class="game">
-            <img src="home/games/{{ game.image }}" alt="{{ game.name }}">
+            <img src="images/{{ game.image }}" alt="{{ game.name }}">
             <h3>
+                {% if game.num and game.num > 1 %}
+                {{ game.num }}
+                {% endif %}
                 {{ game.name }}
                 {% if game.ver %}
                 <small>{{ game.ver }}</small>

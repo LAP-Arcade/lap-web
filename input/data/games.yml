@@ -1,26 +1,46 @@
+- name: Astro City
+  num: 1
+  image: astro_lap@large.jpg
+
 - name: beatmania IIDX
-  ver: 31 EPOLIS
-  image: iidx_lap2.jpg
+  ver: 32 Pinky Crush
+  num: 1
+  image: iidx_lap@large.jpg
+
+- name: CHUNITHM
+  ver: X-VERSE-X
+  num: 1
+  image: chunithm_lap@large.jpg
 
 - name: Dance Dance Revolution
   ver: A3
-  image: ddr_lap2.jpg
+  num: 1
+  image: ddr_lap@large.jpg
 
 - name: DANCERUSH STARDOM
-  image: drs_lap2.jpg
+  num: 1
+  image: drs_lap@large.jpg
 
 - name: GROOVE COASTER
   ver: 4MAX DIAMOND GALAXY
-  image: gc_lap2.jpg
+  num: 1
+  image: gc_lap@large.jpg
 
 - name: jubeat
-  ver: Ave.
-  image: jubeat_lap2.jpg
+  ver: Beyond the Ave.
+  num: 2
+  image: jubeat_lap@large.jpg
 
 - name: SOUND VOLTEX
   ver: EXCEED GEAR
-  image: sdvx_lap2.jpg
+  num: 1
+  image: sdvx_lap@large.jpg
+
+- name: Vewlix
+  num: 1
+  image: vewlix_lap@large.jpg
 
 - name: WACCA
   ver: REVERSE
-  image: wacca_lap2.jpg
+  num: 2
+  image: wacca_lap@large.jpg
